@@ -1,0 +1,11 @@
+{
+  "data": [
+    {
+      "menu_name": "americano",
+      "price": "150",
+      "category": "coffee",
+      "id": "AUzVfH2OrhY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
